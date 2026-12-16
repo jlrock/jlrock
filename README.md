@@ -8,11 +8,11 @@
 
 - 📚 I am very curious and always seek to expand my knowledge, undertake new projects, and evolve professionally as a programmer;
 
-- 💡 I am interested in the areas of Software Development (Fullstack), Artificial Intelligence, and Machine Learning;
+- 💡 My primary areas of interest are full-stack web development, artificial intelligence, machine learning, and computational mathematics;
 
-- 🖥️ Member of the Computational Mathematics Laboratory at UECE (LaMaC).
+- 🖥️ Researcher at the Laboratory of Computational Mathematics at UECE (LaMaC).
 
-## 👨‍💻 Tools used
+## 🛠️ Tools used
 
 <div>
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" width="50" height="50"/>
